@@ -6,15 +6,7 @@ resource "oci_core_instance" "generated_oci_core_instance" {
 		is_monitoring_disabled = "false"
 		plugins_config {
 			desired_state = "DISABLED"
-			name = "WebLogic Management Service"
-		}
-		plugins_config {
-			desired_state = "DISABLED"
 			name = "Vulnerability Scanning"
-		}
-		plugins_config {
-			desired_state = "DISABLED"
-			name = "Oracle Java Management Service"
 		}
 		plugins_config {
 			desired_state = "DISABLED"
@@ -25,20 +17,12 @@ resource "oci_core_instance" "generated_oci_core_instance" {
 			name = "Management Agent"
 		}
 		plugins_config {
-			desired_state = "DISABLED"
-			name = "Fleet Application Management Service"
-		}
-		plugins_config {
 			desired_state = "ENABLED"
 			name = "Custom Logs Monitoring"
 		}
 		plugins_config {
 			desired_state = "DISABLED"
 			name = "Compute RDMA GPU Monitoring"
-		}
-		plugins_config {
-			desired_state = "ENABLED"
-			name = "Compute Instance Run Command"
 		}
 		plugins_config {
 			desired_state = "ENABLED"
@@ -76,21 +60,21 @@ resource "oci_core_instance" "generated_oci_core_instance" {
 		assign_public_ip = "true"
 		subnet_id = "ocid1.subnet.oc1.ap-mumbai-1.aaaaaaaagnktqr7vclydoe7wt7b4mldenzvh3bufqvpxyuldsp7zjokad7yq"
 	}
-	display_name = "ccs-prod-01"
+	display_name = "ccs-prod"
 	instance_options {
 		are_legacy_imds_endpoints_disabled = "true"
 	}
 	is_pv_encryption_in_transit_enabled = "true"
 	metadata = {
-		"ssh_authorized_keys" = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDzhmAMauC1T89SEt/qUy9yKic4g2b54ZvCG7J6Q1EWHcngHXNkZ8uKjIUU95a4f0jPe2NUykeT+4dF1Rz/M7rNG38BAVCPU3Q54TV+wCepK0AxtMA2OVJYjU1QqYQQlXq48RP5Sh9jPHziMSrRMRl1VJN5VmlDOxQW6eW6hgDxT6hApNjCaFtZUf4N+gYUU3dQYpFQ5HJPb7CWpk8npL3/vH18qLpqU7ebsxGRJnjF17QsoEYO9u4nnkBDMXKlToMhlXT1aqAOMvRoIP1OE6tZnbxAJnmX03eVpfER9DUAn2zAJqPbW+NhmwVyJXVKtR5Eh2yQXVkZmODx5o1Dk4zX ssh-key-2026-06-28"
+		"ssh_authorized_keys" = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDFkFM/Zyv273jmUCm9lesG9educIPHZjAiFiHRPEww1oj7riXQp7n22ismS0Nl5xSwUwTewyfbTbHEp8ZUwB4oOBvAU32CGtG70LOTIYWyvF/QKmN1BIhxFygoCx6nYFdlYt4SMcw28+adWG5tl0tabYhypLmXQpnZYZOgDZoUCI/CiPo4GfGWSwRWAAZYoBmZUU/eelnzJEhkSmpGLPRdSUptAhtwX8ges9IYF1Y6/e28z27weoEo2RIS5Is1T/BuyNI33nFKyvfJ7ucU6cWFd0YJhFaL8EB+LrL9Cx3lwlJ4f2WXhAdmB4G2fsvXzuisK7VPm56j73qsMqrt7jXh ssh-key-2026-06-29"
 	}
 	shape = "VM.Standard.A1.Flex"
 	shape_config {
-		memory_in_gbs = "24"
-		ocpus = "4"
+		memory_in_gbs = "6"
+		ocpus = "1"
 	}
 	source_details {
-		source_id = "ocid1.image.oc1.ap-mumbai-1.aaaaaaaa3rs6s4ylyn352rjzwdi2sf33zeh7mhymnuozhrawkelzbnnztfcq"
+		source_id = "ocid1.image.oc1.ap-mumbai-1.aaaaaaaa2gm4bht5gaf4ubvmimpprarmnceguytmzrfufmqfmmvpgyul6z5a"
 		source_type = "image"
 	}
 }
